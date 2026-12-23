@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Proyecto de muestra: no indexar -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Nueve Vanos · Estudio de arquitectura</title>
+  <meta name="description" content="Proyecto y dirección de casas. Mirá las obras, sus plantas y contanos la tuya por WhatsApp. Sitio de muestra con marca ficticia.">
+  <meta name="theme-color" content="#eceeed">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Nueve Vanos · Estudio de arquitectura">
+  <meta property="og:description" content="Proyecto y dirección de casas.">
+  <meta property="og:image" content="https://genson01.github.io/arquitectura-demo/assets/img/medano-3.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<p class="muestra">Web de muestra: el estudio, las obras y los datos son inventados</p>
+
+<header class="header">
+  <a class="logo" href="#inicio" aria-label="Nueve Vanos, ir al inicio">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M1 1h8v8H1zM12 1h8v8h-8zM23 1h8v8h-8zM1 12h8v8H1zM23 12h8v8h-8zM1 23h8v8H1zM12 23h8v8h-8zM23 23h8v8h-8z" fill="currentColor"/><path d="M12 12h8v8h-8z" fill="#b5532b"/></svg>
+    Nueve Vanos
+  </a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu" class="nav" aria-label="Principal">
+    <a href="#obras">Obras</a>
+    <a href="#estudio">El estudio</a>
+    <a href="#proceso">Cómo trabajamos</a>
+    <a class="nav__cta" href="#consulta">Contanos tu proyecto</a>
+  </nav>
+</header>
+
+<main id="contenido">
+<section class="hero" id="inicio">
+  <div class="hero__texto">
+    <h1>Casas pensadas para la luz de cada hora</h1>
+    <p>Proyecto y dirección de obra, del primer dibujo a la entrega de llaves.</p>
+  </div>
+  <div class="hero__vista">
+  <div class="hero__fotos" id="fotos"><img class="activa" src="assets/img/medano-3.jpg" width="1600" height="900" fetchpriority="high" alt="Casa Médano: una planta larga de hormigón, madera y vidrio frente a una pileta"></div>
+  <div class="reloj">
+    <label for="hora">Mové la hora y mirá cómo cambia la casa</label>
+    <input type="range" id="hora" min="0" max="5" step="1" value="3" aria-valuetext="17 horas">
+    <p class="reloj__dato" aria-live="polite"><b id="hora-num">17:00</b> <span id="hora-texto">El sol baja por el oeste y entra de costado al estar.</span></p>
+  </div>
+  </div>
+</section>
+
+<section class="obras caja" id="obras">
+  <div class="titulo"><h2>Obras</h2><p>Cada una se puede ver terminada o en planta.</p></div>
+    <article class="obra obra--1" id="obra-medano">
+      <div class="lamina" data-lamina>
+        <img class="lamina__casa" src="assets/img/medano-3.jpg" width="1600" height="900" loading="lazy" alt="Casa Médano: casa de una planta con losa de hormigón, paños de madera y pileta">
+        <img class="lamina__planta" src="assets/img/planta-medano.jpg" width="1200" height="960" loading="lazy" alt="Planta de Casa Médano: estar central con chimenea y dos dormitorios a cada lado" hidden>
+        <svg class="lamina__norte" viewBox="0 0 24 34" role="img" aria-label="El norte está hacia abajo" hidden><path d="M12 22V2M6 16l6 7 6-7" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="12" y="33" text-anchor="middle" font-size="10" fill="currentColor">N</text></svg>
+        <div class="lamina__botones" role="group" aria-label="Ver Casa Médano">
+          <button type="button" data-ver="casa" aria-pressed="true">Casa</button><button type="button" data-ver="planta" aria-pressed="false">Planta</button>
+        </div>
+      </div>
+      <div class="obra__texto">
+        <h3>Casa Médano</h3>
+        <p>Una sola planta bajo una losa larga. Los dormitorios van a los costados y el estar queda en el medio, abierto a la pileta y al norte.</p>
+        <dl><div><dt>Lugar</dt><dd>Costa bonaerense</dd></div><div><dt>Superficie</dt><dd>144 m² cubiertos</dd></div><div><dt>Materiales</dt><dd>Hormigón visto, madera y vidrio</dd></div></dl>
+        <a class="enlace" href="https://wa.me/5492494490707" data-wa="Hola, vi Casa Médano en la web y me gustaría hacer algo parecido.">Consultar por una casa así</a>
+      </div>
+    </article>
+    <article class="obra obra--2" id="obra-eucaliptos">
+      <div class="lamina" data-lamina>
+        <img class="lamina__casa" src="assets/img/eucaliptos.jpg" width="1600" height="900" loading="lazy" alt="Casa Eucaliptos: casa de dos plantas con volumen de hormigón en voladizo sobre base de ladrillo">
+        <img class="lamina__planta" src="assets/img/planta-eucaliptos.jpg" width="1200" height="960" loading="lazy" alt="Planta de Casa Eucaliptos: estar y cocina en planta baja, con la escalera contra el muro del fondo" hidden>
+        <svg class="lamina__norte" viewBox="0 0 24 34" role="img" aria-label="El norte está hacia abajo" hidden><path d="M12 22V2M6 16l6 7 6-7" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="12" y="33" text-anchor="middle" font-size="10" fill="currentColor">N</text></svg>
+        <div class="lamina__botones" role="group" aria-label="Ver Casa Eucaliptos">
+          <button type="button" data-ver="casa" aria-pressed="true">Casa</button><button type="button" data-ver="planta" aria-pressed="false">Planta</button>
+        </div>
+      </div>
+      <div class="obra__texto">
+        <h3>Casa Eucaliptos</h3>
+        <p>El volumen de arriba se adelanta sobre el de ladrillo. Abajo de ese voladizo entran los autos y se llega a la casa sin mojarse.</p>
+        <dl><div><dt>Lugar</dt><dd>Sierras de Tandil</dd></div><div><dt>Superficie</dt><dd>170 m² en dos plantas</dd></div><div><dt>Materiales</dt><dd>Ladrillo, hormigón y madera</dd></div></dl>
+        <a class="enlace" href="https://wa.me/5492494490707" data-wa="Hola, vi Casa Eucaliptos en la web y me gustaría hacer algo parecido.">Consultar por una casa así</a>
+      </div>
+    </article>
+    <article class="obra obra--3" id="obra-medianera">
+      <div class="lamina" data-lamina>
+        <img class="lamina__casa" src="assets/img/medianera.jpg" width="1600" height="900" loading="lazy" alt="Casa entre medianeras: casa de tres niveles entre medianeras de ladrillo, con parasoles color cobre">
+        <img class="lamina__planta" src="assets/img/planta-medianera.jpg" width="1200" height="960" loading="lazy" alt="Planta de Casa entre medianeras: entrada, estar, taller y patio al fondo de un lote angosto" hidden>
+        <svg class="lamina__norte" viewBox="0 0 24 34" role="img" aria-label="El norte está hacia abajo" hidden><path d="M12 22V2M6 16l6 7 6-7" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="12" y="33" text-anchor="middle" font-size="10" fill="currentColor">N</text></svg>
+        <div class="lamina__botones" role="group" aria-label="Ver Casa entre medianeras">
+          <button type="button" data-ver="casa" aria-pressed="true">Casa</button><button type="button" data-ver="planta" aria-pressed="false">Planta</button>
+        </div>
+      </div>
+      <div class="obra__texto">
+        <h3>Casa entre medianeras</h3>
+        <p>Un lote angosto resuelto hacia arriba. Los parasoles dan privacidad del lado de la calle y el patio del fondo le da luz a la planta baja.</p>
+        <dl><div><dt>Lugar</dt><dd>Lote urbano de 8,66 m</dd></div><div><dt>Superficie</dt><dd>300 m² en tres niveles</dd></div><div><dt>Materiales</dt><dd>Ladrillo, parasoles y hormigón</dd></div></dl>
+        <a class="enlace" href="https://wa.me/5492494490707" data-wa="Hola, vi Casa entre medianeras en la web y me gustaría hacer algo parecido.">Consultar por una casa así</a>
+      </div>
+    </article>
+    <article class="obra obra--4" id="obra-patio">
+      <div class="lamina" data-lamina>
+        <img class="lamina__casa" src="assets/img/patio.jpg" width="1600" height="900" loading="lazy" alt="Casa Patio: casa blanca vista desde arriba, con un patio central y un árbol">
+        <img class="lamina__planta" src="assets/img/planta-patio.jpg" width="1200" height="960" loading="lazy" alt="Planta de Casa Patio: ambientes alrededor de un patio cuadrado con espejo de agua" hidden>
+        <svg class="lamina__norte" viewBox="0 0 24 34" role="img" aria-label="El norte está hacia abajo" hidden><path d="M12 22V2M6 16l6 7 6-7" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="12" y="33" text-anchor="middle" font-size="10" fill="currentColor">N</text></svg>
+        <div class="lamina__botones" role="group" aria-label="Ver Casa Patio">
+          <button type="button" data-ver="casa" aria-pressed="true">Casa</button><button type="button" data-ver="planta" aria-pressed="false">Planta</button>
+        </div>
+      </div>
+      <div class="obra__texto">
+        <h3>Casa Patio</h3>
+        <p>Toda la casa gira alrededor de un patio con un árbol y un espejo de agua. Cada ambiente tiene una ventana hacia adentro y otra hacia afuera.</p>
+        <dl><div><dt>Lugar</dt><dd>Lote en esquina</dd></div><div><dt>Superficie</dt><dd>250 m² en una planta</dd></div><div><dt>Materiales</dt><dd>Revoque blanco, madera y vidrio</dd></div></dl>
+        <a class="enlace" href="https://wa.me/5492494490707" data-wa="Hola, vi Casa Patio en la web y me gustaría hacer algo parecido.">Consultar por una casa así</a>
+      </div>
+    </article>
+</section>
+
+<section class="estudio" id="estudio">
+  <img src="assets/img/interior.jpg" width="1600" height="900" loading="lazy" alt="Estar de Casa Médano visto desde adentro, con la pileta y el jardín detrás del ventanal">
+  <div class="estudio__texto">
+    <h2>Primero visitamos el terreno</h2>
+    <p>Antes de dibujar miramos por dónde sale el sol, de dónde viene el viento y qué se ve desde cada punto. Después hablamos de cómo vivís y de cuánto querés gastar. Con eso recién aparece la casa.</p>
+    <p>Somos un estudio chico: quien proyecta tu casa es quien te atiende y va a la obra.</p>
+  </div>
+</section>
+
+<section class="proceso caja" id="proceso">
+  <div class="titulo"><h2>Cómo trabajamos</h2><p>Cuatro etapas. En cada una sabés qué recibís.</p></div>
+  <ol>
+    <li><h3>Charla y visita</h3><p>Vemos el terreno, tus necesidades y el presupuesto.</p><p class="recibis">Recibís una propuesta de honorarios.</p></li>
+    <li><h3>Anteproyecto</h3><p>Dibujamos la casa y la ajustamos con vos hasta que cierre.</p><p class="recibis">Recibís plantas, imágenes y un costo estimado.</p></li>
+    <li><h3>Proyecto y permisos</h3><p>Definimos estructura, instalaciones y materiales.</p><p class="recibis">Recibís los planos para construir y presentar.</p></li>
+    <li><h3>Dirección de obra</h3><p>Coordinamos los gremios y controlamos cada avance.</p><p class="recibis">Recibís un informe con fotos y gastos.</p></li>
+  </ol>
+</section>
+
+<section class="consulta" id="consulta">
+  <div class="caja consulta__grilla">
+    <div><h2>Contanos tu proyecto</h2><p>Completá estos datos y se abre WhatsApp con el mensaje escrito. Lo revisás y lo mandás.</p>
+      <blockquote id="previa" aria-live="polite"></blockquote></div>
+    <form id="form">
+      <fieldset><legend>¿Qué querés hacer?</legend><div class="opciones">
+        <label><input type="radio" name="tipo" value="una casa nueva" checked><span>Casa nueva</span></label><label><input type="radio" name="tipo" value="una ampliación"><span>Ampliación</span></label><label><input type="radio" name="tipo" value="una reforma"><span>Reforma</span></label><label><input type="radio" name="tipo" value="un local u oficina"><span>Local u oficina</span></label></div></fieldset>
+      <fieldset><legend>¿Ya tenés el terreno o la propiedad?</legend><div class="opciones">
+        <label><input type="radio" name="terreno" value="Ya tengo el lugar" checked><span>Sí</span></label><label><input type="radio" name="terreno" value="Todavía estoy buscando el lugar"><span>Estoy buscando</span></label></div></fieldset>
+      <div class="campo"><label for="metros">Superficie aproximada: <output id="metros-num" for="metros">120 m²</output></label><input type="range" id="metros" min="20" max="400" step="10" value="120"></div>
+      <div class="campo"><label for="lugar">Localidad</label><input type="text" id="lugar" name="lugar" autocomplete="address-level2" maxlength="60" placeholder="Por ejemplo, Tandil"></div>
+      <button class="boton" type="submit">Seguir en WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="pie"><div class="caja">
+  <p>Nueve Vanos es un estudio inventado para mostrar cómo puede ser una web de arquitectura. Las casas también se diseñaron para esta muestra.</p>
+  <p>Diseño y desarrollo: <a href="https://genson01.github.io/">Franco Genson</a></p>
+</div></footer>
+<script src="data/estudio.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
